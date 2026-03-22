@@ -1,0 +1,29 @@
+{
+  "arch": "x86_64",
+  "build": "he0a8d7e_0",
+  "build_number": 0,
+  "channel": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64",
+  "constrains": [],
+  "depends": [
+    "__glibc >=2.28,<3.0.a0",
+    "libgcc >=14",
+    "ncurses >=6.5,<7.0a0",
+    "readline >=8.3,<9.0a0",
+    "zlib >=1.2.13,<2.0a0"
+  ],
+  "features": "",
+  "fn": "sqlite-3.51.1-he0a8d7e_0.conda",
+  "legacy_bz2_md5": "2ff3b7a23835ec2ecab88fd9cad929d8",
+  "license": "blessing",
+  "license_family": "Other",
+  "md5": "63165d4db945c028e17efd2c87320926",
+  "name": "sqlite",
+  "platform": "linux",
+  "sha256": "7f5ed30f1fd5a9affaf7ea4e0c6b173ee1336138d8a9e4d6ac86908dc0577acb",
+  "size": 1264581,
+  "subdir": "linux-64",
+  "timestamp": 1767608556695,
+  "track_features": "",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64/sqlite-3.51.1-he0a8d7e_0.conda",
+  "version": "3.51.1"
+}

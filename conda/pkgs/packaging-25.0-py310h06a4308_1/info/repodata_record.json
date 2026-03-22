@@ -1,0 +1,25 @@
+{
+  "arch": "x86_64",
+  "build": "py310h06a4308_1",
+  "build_number": 1,
+  "channel": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.10,<3.11.0a0"
+  ],
+  "features": "",
+  "fn": "packaging-25.0-py310h06a4308_1.conda",
+  "legacy_bz2_md5": "69a9e023b6fb79c25994af0e376ed740",
+  "license": "Apache-2.0 or BSD-2-Clause",
+  "license_family": "Apache",
+  "md5": "9dbfc8e5e0c83f59b1486b3b1323d4a5",
+  "name": "packaging",
+  "platform": "linux",
+  "sha256": "8840daaccce89d8dfb158869c6fb4b67ea1ee07dd5eb6a8b1f6adafe33443a35",
+  "size": 167968,
+  "subdir": "linux-64",
+  "timestamp": 1761049131159,
+  "track_features": "",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64/packaging-25.0-py310h06a4308_1.conda",
+  "version": "25.0"
+}

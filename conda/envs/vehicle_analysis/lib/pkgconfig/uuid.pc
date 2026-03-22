@@ -1,0 +1,11 @@
+prefix=/root/autodl-tmp/conda/envs/vehicle_analysis
+exec_prefix=/root/autodl-tmp/conda/envs/vehicle_analysis
+libdir=/root/autodl-tmp/conda/envs/vehicle_analysis/lib
+includedir=/root/autodl-tmp/conda/envs/vehicle_analysis/include
+
+Name: uuid
+Description: Universally unique id library
+Version: 2.32.1
+Requires:
+Cflags: -I${includedir}/uuid
+Libs: -L${libdir} -luuid

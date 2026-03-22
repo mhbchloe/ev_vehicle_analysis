@@ -1,0 +1,23 @@
+{
+  "build": "he532380_0",
+  "build_number": 0,
+  "channel": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [],
+  "features": "",
+  "fn": "tzdata-2025c-he532380_0.conda",
+  "legacy_bz2_md5": "ac2e43b8492bdb5ddb1a0042b8ef6fdf",
+  "license": "CC-PDDC OR BSD-3-Clause",
+  "license_family": "BSD",
+  "md5": "6e382d15985f0eb3641376c4ec105389",
+  "name": "tzdata",
+  "noarch": "generic",
+  "package_type": "noarch_generic",
+  "sha256": "736c2d2bd5ee924c905e7b41024d3887828e9ce048643352f273aa92087629a3",
+  "size": 121242,
+  "subdir": "noarch",
+  "timestamp": 1768849111957,
+  "track_features": "",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/noarch/tzdata-2025c-he532380_0.conda",
+  "version": "2025c"
+}

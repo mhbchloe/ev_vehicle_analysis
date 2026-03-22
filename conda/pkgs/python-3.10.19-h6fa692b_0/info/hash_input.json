@@ -1,0 +1,22 @@
+{
+  "cxx_compiler": "gxx",
+  "expat": "2",
+  "channel_targets": "defaults",
+  "tk": "8.6",
+  "readline": "8",
+  "ncurses": "6",
+  "openssl": "3",
+  "libnsl": "2.0",
+  "zlib": "1.2",
+  "xorg_xorgproto": "2024",
+  "cxx_compiler_version": "11.2.0",
+  "sqlite": "3",
+  "xorg_libx11": "1",
+  "target_platform": "linux-64",
+  "c_compiler": "gcc",
+  "libuuid": "1",
+  "c_compiler_version": "11.2.0",
+  "BUILD": "x86_64-conda_el8-linux-gnu",
+  "bzip2": "1",
+  "xz": "5"
+}

@@ -1,0 +1,28 @@
+{
+  "arch": "x86_64",
+  "build": "h7354ed3_0",
+  "build_number": 0,
+  "channel": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64",
+  "constrains": [],
+  "depends": [
+    "__glibc >=2.28,<3.0.a0",
+    "libexpat 2.7.4 h7354ed3_0",
+    "libgcc >=14",
+    "libstdcxx >=14"
+  ],
+  "features": "",
+  "fn": "expat-2.7.4-h7354ed3_0.conda",
+  "legacy_bz2_md5": "b4933d76578e46968a8c92a39138f8de",
+  "license": "MIT",
+  "license_family": "MIT",
+  "md5": "575218bf09aa99037a6e3bb1f43796a8",
+  "name": "expat",
+  "platform": "linux",
+  "sha256": "6dc018cce7a88683c5e9b8ed14906ff342e8fee7307205123c588f9775a1b026",
+  "size": 25302,
+  "subdir": "linux-64",
+  "timestamp": 1770062547137,
+  "track_features": "",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64/expat-2.7.4-h7354ed3_0.conda",
+  "version": "2.7.4"
+}

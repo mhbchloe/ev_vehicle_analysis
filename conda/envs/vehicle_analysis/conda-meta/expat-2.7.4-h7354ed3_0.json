@@ -1,0 +1,56 @@
+{
+  "build": "h7354ed3_0",
+  "build_number": 0,
+  "channel": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64",
+  "constrains": [],
+  "depends": [
+    "__glibc >=2.28,<3.0.a0",
+    "libexpat 2.7.4 h7354ed3_0",
+    "libgcc >=14",
+    "libstdcxx >=14"
+  ],
+  "extracted_package_dir": "/root/autodl-tmp/conda/pkgs/expat-2.7.4-h7354ed3_0",
+  "features": "",
+  "files": [
+    "bin/xmlwf",
+    "share/man/man1/xmlwf.1"
+  ],
+  "fn": "expat-2.7.4-h7354ed3_0.conda",
+  "legacy_bz2_md5": "b4933d76578e46968a8c92a39138f8de",
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "/root/autodl-tmp/conda/pkgs/expat-2.7.4-h7354ed3_0",
+    "type": 1
+  },
+  "md5": "575218bf09aa99037a6e3bb1f43796a8",
+  "name": "expat",
+  "package_tarball_full_path": "/root/autodl-tmp/conda/pkgs/expat-2.7.4-h7354ed3_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "bin/xmlwf",
+        "path_type": "hardlink",
+        "sha256": "31b6ff9d2a3c442d5f5f8c52fcb9f6b1ec03050325ec555df0eb0d014a5f8385",
+        "sha256_in_prefix": "31b6ff9d2a3c442d5f5f8c52fcb9f6b1ec03050325ec555df0eb0d014a5f8385",
+        "size_in_bytes": 47104
+      },
+      {
+        "_path": "share/man/man1/xmlwf.1",
+        "path_type": "hardlink",
+        "sha256": "825f0d8a1e62cb022543bbc875dec92fbc3dfae874b0b68e481d53190aa96cc7",
+        "sha256_in_prefix": "825f0d8a1e62cb022543bbc875dec92fbc3dfae874b0b68e481d53190aa96cc7",
+        "size_in_bytes": 11514
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "6dc018cce7a88683c5e9b8ed14906ff342e8fee7307205123c588f9775a1b026",
+  "size": 25302,
+  "subdir": "linux-64",
+  "timestamp": 1770062547137,
+  "track_features": "",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64/expat-2.7.4-h7354ed3_0.conda",
+  "version": "2.7.4"
+}

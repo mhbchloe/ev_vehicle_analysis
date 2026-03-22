@@ -1,0 +1,27 @@
+{
+  "arch": "x86_64",
+  "build": "h1b28b03_0",
+  "build_number": 0,
+  "channel": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64",
+  "constrains": [],
+  "depends": [
+    "__glibc >=2.28,<3.0.a0",
+    "ca-certificates",
+    "libgcc >=14"
+  ],
+  "features": "",
+  "fn": "openssl-3.0.19-h1b28b03_0.conda",
+  "legacy_bz2_md5": "03fafddaa4c7afc7134e28dbb63f2b70",
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "md5": "5bf913f777cef6481f325fe4b769a1a9",
+  "name": "openssl",
+  "platform": "linux",
+  "sha256": "5dea98aa3b68bd52ca15d47ccf7f3afcb2559f069c2bca47c8033621b9510102",
+  "size": 4643470,
+  "subdir": "linux-64",
+  "timestamp": 1769779022918,
+  "track_features": "",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64/openssl-3.0.19-h1b28b03_0.conda",
+  "version": "3.0.19"
+}

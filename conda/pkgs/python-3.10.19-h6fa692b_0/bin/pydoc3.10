@@ -1,0 +1,5 @@
+#!/home/task_176106454410947/conda-bld/python-split_1761064601249/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac/bin/python3.10
+
+import pydoc
+if __name__ == '__main__':
+    pydoc.cli()

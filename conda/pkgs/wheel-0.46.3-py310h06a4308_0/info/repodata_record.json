@@ -1,0 +1,26 @@
+{
+  "arch": "x86_64",
+  "build": "py310h06a4308_0",
+  "build_number": 0,
+  "channel": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64",
+  "constrains": [],
+  "depends": [
+    "packaging >=24.0",
+    "python >=3.10,<3.11.0a0"
+  ],
+  "features": "",
+  "fn": "wheel-0.46.3-py310h06a4308_0.conda",
+  "legacy_bz2_md5": "fa2d9294346893c25604d9e4f94c8b2f",
+  "license": "MIT",
+  "license_family": "MIT",
+  "md5": "5097ab51ca79b233026197da6d873dbf",
+  "name": "wheel",
+  "platform": "linux",
+  "sha256": "a0c5617c4786eafbc0673fd9af656b68c6083e186a58730f56ac19dbb3b623c4",
+  "size": 55199,
+  "subdir": "linux-64",
+  "timestamp": 1769450262895,
+  "track_features": "",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64/wheel-0.46.3-py310h06a4308_0.conda",
+  "version": "0.46.3"
+}

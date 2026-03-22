@@ -1,0 +1,25 @@
+{
+  "arch": "x86_64",
+  "build": "h9b100fa_0",
+  "build_number": 0,
+  "channel": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64",
+  "constrains": [],
+  "depends": [
+    "libgcc-ng >=11.2.0"
+  ],
+  "features": "",
+  "fn": "xorg-libxdmcp-1.1.5-h9b100fa_0.conda",
+  "legacy_bz2_md5": "06a53975cfb6a6c46f7c60a0860a546c",
+  "license": "MIT",
+  "license_family": "MIT",
+  "md5": "c284a09ddfba81d9c4e740110f09ea06",
+  "name": "xorg-libxdmcp",
+  "platform": "linux",
+  "sha256": "459c8497d1c22b020404b481fa12011abeb27d8eefde37dd4ac9f5a443fd5ac7",
+  "size": 19260,
+  "subdir": "linux-64",
+  "timestamp": 1745992279492,
+  "track_features": "",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64/xorg-libxdmcp-1.1.5-h9b100fa_0.conda",
+  "version": "1.1.5"
+}

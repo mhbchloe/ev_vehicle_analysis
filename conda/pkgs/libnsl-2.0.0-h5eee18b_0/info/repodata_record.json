@@ -1,0 +1,25 @@
+{
+  "arch": "x86_64",
+  "build": "h5eee18b_0",
+  "build_number": 0,
+  "channel": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64",
+  "constrains": [],
+  "depends": [
+    "libgcc-ng >=11.2.0"
+  ],
+  "features": "",
+  "fn": "libnsl-2.0.0-h5eee18b_0.conda",
+  "legacy_bz2_md5": "052ef554ca63e4050127e1adb78c57e4",
+  "license": "GPL-2.0-only",
+  "license_family": "GPL",
+  "md5": "55e3f1b0c2a70454cdf1a5d64fb44752",
+  "name": "libnsl",
+  "platform": "linux",
+  "sha256": "34fbadc1e86ee37b19b98799b4f806d8be205e9c0220bdb76598f0295961812e",
+  "size": 31754,
+  "subdir": "linux-64",
+  "timestamp": 1666886617155,
+  "track_features": "",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64/libnsl-2.0.0-h5eee18b_0.conda",
+  "version": "2.0.0"
+}
